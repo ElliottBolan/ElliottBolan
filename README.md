@@ -1,9 +1,7 @@
 - 👋 Hi, I’m @ElliottBolan
-- 👀 I’m interested in: Everything STEM
-- 🌱 I’m currently learning: Operating Systems Concepts, Automata Theory, Computer Vision, Computer Graphics
-- 💞️ I’m looking to collaborate on projects of different sorts!
+- 👀 I’m interested in: Everything STEM, but my main interests right now are Full-Stack Development, Databases, and Machine Learning.
 - 📫 How to reach me: @elliott.zip on discord, or @elliottbolan on ig!
-- ⚡ Fun facts: I love working out and I love eating!
+- ⚡ Fun facts: I have dogs, and I love being active!
 
 <!---
 ElliottBolan/ElliottBolan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
