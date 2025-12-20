@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @ElliottBolan
-- 👀 I’m interested in: Everything STEM, but my main interests right now are Full-Stack Development, Databases, and Machine Learning.
+- 👀 I’m interested in: Everything STEM, but my main interests right now are Full-Stack, Databases, and Machine Learning.
 - 📫 How to reach me: @elliott.zip on discord, or @elliottbolan on ig!
 - ⚡ Fun facts: I have dogs, and I love being active!
 
