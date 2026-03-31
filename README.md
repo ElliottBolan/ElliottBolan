@@ -1,7 +1,6 @@
 - 👋 Hi, I’m @ElliottBolan
-- 👀 I’m interested in: Everything STEM, but my main interests right now are Full-Stack, Databases, and Machine Learning.
-- 📫 How to reach me: @elliott.zip on discord, or @elliottbolan on ig!
-- ⚡ Fun facts: I have dogs, and I love being active!
+- 📫 How to reach me: @elliott.zip on discord!
+- ⚡ Vibe Check: Nobody's perfect. Trying is the biggest step.
 
 <!---
 ElliottBolan/ElliottBolan is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
